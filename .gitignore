@@ -1,0 +1,48 @@
+# Build directories
+build/
+bin/
+obj/
+
+# Compiled object files
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+
+# Executables
+*.exe
+*.out
+json_demo
+
+# IDE specific files
+.vscode/
+.idea/
+*.ioc
+.settings/
+
+# STM32CubeIDE specific
+Debug/
+Release/
+.cproject
+.project
+
+# ESP-IDF specific
+build/
+sdkconfig
+sdkconfig.old
+*.pyc
+
+# OS specific
+.DS_Store
+Thumbs.db
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
